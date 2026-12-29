@@ -5,3 +5,5 @@ node_modules/
 data/
 *.db
 .DS_Store
+server_backup.jsserver -backup.js
+*backup*.js
